@@ -1,0 +1,21 @@
+<div class="h-screen bg-linear-65 from-blue-50 to-indigo-100 flex justify-center items-center p-[20px]">
+    <div class="w-full max-w-md bg-white shadow-xl rounded-2xl p-8 sm:p-10 ">
+        <h1 class="text-center font-bold text-lg sm:text-3xl text-blue-800">Welcome to SkillHiev</h1>
+        <form [formGroup]="loginForm" (submit)="login()">
+            <div class="mb-3">
+                <label class="block" for="email">Email</label>
+                <input class="w-full border-2 rounded-xl p-2 border-indigo-400" type="email" placeholder="john@gmail.com" formControlName="email">
+            </div>
+            <div class="mb-3">
+                <label class="block" for="password">Password</label>
+                <input class="w-full border-2 rounded-xl p-2 border-indigo-400" type="password" formControlName="password">
+            </div>
+            <div class="mb-3 text-center">
+                <button class="w-full bg-blue-900 rounded-lg text-white py-2 text-lg font-bold"  type="submit">Login</button>
+            </div>
+            <div>
+                <p class="float-right">You don't have an account <span [routerLink]="['/register']" class="text-blue-800">Register here....</span></p>
+            </div>
+        </form>
+    </div>
+</div>

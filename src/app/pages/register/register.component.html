@@ -1,0 +1,32 @@
+<div class="h-screen bg-linear-65 from-blue-50 to-indigo-100 flex justify-center items-center p-[20px]">
+    <div class="w-full max-w-md bg-white shadow-xl rounded-2xl p-8 sm:p-10 ">
+        <h1 class="text-center font-bold text-lg sm:text-3xl text-blue-800">Create an Account</h1>
+        <form [formGroup]="registerForm" (submit)="register()">
+            <div class="mb-3">
+                <label class="block" for="name">Name</label>
+                <input class="w-full border-2 rounded-xl p-2 border-indigo-400" type="text" placeholder="John Wick" formControlName="name">
+            </div>
+            <div class="mb-3">
+                <label class="block" for="email">Email</label>
+                <input class="w-full border-2 rounded-xl p-2 border-indigo-400" type="email" placeholder="john@gmail.com" formControlName="email">
+            </div>
+            <div class="mb-3">
+                <label class="block" for="password">Password</label>
+                <input class="w-full border-2 rounded-xl p-2 border-indigo-400" type="password" formControlName="password">
+            </div>
+            <div class="mb-3">
+                <label class="block" for="role">Role</label>
+                <select name="" id="role" class="w-full border-2 rounded-xl p-2 border-indigo-400" formControlName="role">
+                    <option value="student" selected>Student</option>
+                    <option value="instructor">Instructor</option>
+                </select>
+            </div>
+            <div class="mb-3 text-center">
+                <button class="w-full bg-blue-900 rounded-lg text-white py-2 text-lg font-bold"  type="submit">Register</button>
+            </div>
+            <div>
+                <p class="float-right">Already have an account <span [routerLink]="['/login']" class="text-blue-800">Login here....</span></p>
+            </div>
+        </form>
+    </div>
+</div>
